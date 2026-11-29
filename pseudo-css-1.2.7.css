@@ -1565,12 +1565,7 @@ body:has(.content > .overview, .favourites .favourites) .tooltip .content:has(.c
     transition: all var(--master-transition-timer);
     white-space: nowrap;
     display: inline-block;
-    width: 140px;
-    padding: 3px 0px 3px 0px;
-}
-
-.markdown .markdown-spoiler:hover:before, .reply .markdown-spoiler:hover:before, .reply:has(a.name[href*="/pseudo/"]) .markdown-spoiler:hover:before {
-    width: 155px;
+    padding: 3px 6px 3px 6px;
 }
 
 /*════════ Adjusting Block Quotes ════════*/
